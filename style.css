@@ -1,3 +1,6 @@
+
+/* ===== GLOBAL SETTINGS ===== */
+
 * {
     box-sizing: border-box;
 }
@@ -31,6 +34,10 @@ a {
     margin: 0 auto;
     padding: 0 20px;
 }
+
+
+/* ===== HEADER ===== */
+
 header {
     position: sticky;
     top: 0;
@@ -92,6 +99,9 @@ nav a:hover {
     color: #1B2A5C;
 }
 
+
+/* ===== HOME ===== */
+
 .hero {
     background: #1B2A5C;
     color: #FFFFFF;
@@ -145,6 +155,9 @@ nav a:hover {
     color: #FFFFFF;
 }
 
+
+/* ===== SECTIONS ===== */
+
 section {
     padding: 56px 0;
 }
@@ -197,6 +210,9 @@ h2::after {
     margin-top: 16px;
 }
 
+
+/* ===== ACADEMICS ===== */
+
 .academic-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
@@ -214,6 +230,7 @@ h2::after {
     object-fit: cover;
     display: block;
 }
+
 .academic-card h3 {
     padding: 18px 20px 5px;
 }
@@ -222,6 +239,10 @@ h2::after {
     padding: 0 20px 20px;
     line-height: 1.6;
 }
+
+
+/* ===== ENROLLMENT ===== */
+
 .enrollment-image {
     max-width: 750px;
     margin: 25px auto;
@@ -266,6 +287,9 @@ h2::after {
     color: #1B2A5C;
 }
 
+
+/* ===== GALLERY ===== */
+
 .gallery-category {
     color: #1B2A5C;
     font-size: 22px;
@@ -295,6 +319,59 @@ h2::after {
     object-fit: cover;
     display: block;
 }
+
+
+/* ===== GALLERY PAGE CHANGES ===== */
+
+/* Added background for the separate gallery page */
+.gallery-page {
+    background: #F4F6FB;
+}
+
+/* Added spacing for the See More section */
+.gallery-more {
+    margin-top: -15px;
+    margin-bottom: 30px;
+}
+
+/* Added See More appearance */
+.gallery-more summary {
+    color: #1B2A5C;
+    font-weight: bold;
+    text-align: center;
+    padding: 12px;
+    cursor: pointer;
+    list-style: none;
+}
+
+/* Removed the default browser marker */
+.gallery-more summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Added down arrow */
+.gallery-more summary::after {
+    content: " ▼";
+    color: #F2B705;
+}
+
+/* Changed arrow when expanded */
+.gallery-more[open] summary::after {
+    content: " ▲";
+}
+
+/* Added hover effect */
+.gallery-more summary:hover {
+    color: #b58a00;
+}
+
+/* Added spacing above revealed images */
+.gallery-more .gallery-grid {
+    margin-top: 15px;
+}
+
+
+/* ===== NEWS & EVENTS ===== */
 
 .news-card {
     padding: 0;
@@ -329,6 +406,9 @@ h2::after {
     line-height: 1.6;
 }
 
+
+/* ===== CONTACT ===== */
+
 .contact-info {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -355,6 +435,9 @@ h2::after {
     color: #b58a00;
     text-decoration: underline;
 }
+
+
+/* ===== CONTACT FORM ===== */
 
 form {
     background: #FFFFFF;
@@ -403,6 +486,8 @@ button {
 }
 
 
+/* ===== FOOTER ===== */
+
 footer {
     background: #1B2A5C;
     color: #dfe4f5;
@@ -415,6 +500,7 @@ footer {
 footer a {
     color: #F2B705;
 }
+
 
 .home-section {
     padding: 0;
