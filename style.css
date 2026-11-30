@@ -1,6 +1,4 @@
 
-/* ===== GLOBAL SETTINGS ===== */
-
 * {
     box-sizing: border-box;
 }
@@ -35,8 +33,6 @@ a {
     padding: 0 20px;
 }
 
-
-/* ===== HEADER ===== */
 
 header {
     position: sticky;
@@ -100,8 +96,6 @@ nav a:hover {
 }
 
 
-/* ===== HOME ===== */
-
 .hero {
     background: #1B2A5C;
     color: #FFFFFF;
@@ -156,8 +150,6 @@ nav a:hover {
 }
 
 
-/* ===== SECTIONS ===== */
-
 section {
     padding: 56px 0;
 }
@@ -210,8 +202,6 @@ h2::after {
     margin-top: 16px;
 }
 
-
-/* ===== ACADEMICS ===== */
 
 .academic-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -288,7 +278,6 @@ h2::after {
 }
 
 
-/* ===== GALLERY ===== */
 
 .gallery-category {
     color: #1B2A5C;
@@ -320,21 +309,15 @@ h2::after {
     display: block;
 }
 
-
-/* ===== GALLERY PAGE CHANGES ===== */
-
-/* Added background for the separate gallery page */
 .gallery-page {
     background: #F4F6FB;
 }
 
-/* Added spacing for the See More section */
 .gallery-more {
     margin-top: -15px;
     margin-bottom: 30px;
 }
 
-/* Added See More appearance */
 .gallery-more summary {
     color: #1B2A5C;
     font-weight: bold;
@@ -344,34 +327,28 @@ h2::after {
     list-style: none;
 }
 
-/* Removed the default browser marker */
 .gallery-more summary::-webkit-details-marker {
     display: none;
 }
 
-/* Added down arrow */
+
 .gallery-more summary::after {
     content: " ▼";
     color: #F2B705;
 }
 
-/* Changed arrow when expanded */
 .gallery-more[open] summary::after {
     content: " ▲";
 }
 
-/* Added hover effect */
+
 .gallery-more summary:hover {
     color: #b58a00;
 }
 
-/* Added spacing above revealed images */
 .gallery-more .gallery-grid {
     margin-top: 15px;
 }
-
-
-/* ===== NEWS & EVENTS ===== */
 
 .news-card {
     padding: 0;
@@ -407,8 +384,6 @@ h2::after {
 }
 
 
-/* ===== CONTACT ===== */
-
 .contact-info {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -435,9 +410,6 @@ h2::after {
     color: #b58a00;
     text-decoration: underline;
 }
-
-
-/* ===== CONTACT FORM ===== */
 
 form {
     background: #FFFFFF;
@@ -484,23 +456,6 @@ button {
     padding: 12px;
     cursor: pointer;
 }
-
-
-/* ===== FOOTER ===== */
-
-footer {
-    background: #1B2A5C;
-    color: #dfe4f5;
-    text-align: center;
-    padding: 28px 20px;
-    font-size: .9rem;
-    border-top: 3px solid #F2B705;
-}
-
-footer a {
-    color: #F2B705;
-}
-
 
 .home-section {
     padding: 0;
